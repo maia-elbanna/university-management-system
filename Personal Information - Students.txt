@@ -1,0 +1,31 @@
+TP Number, name, degree, department, contact number
+TP001, Alice Tan, Computer Science, Computing, +60123456701
+TP002, Brian Lee, Mechanical Engineering, Engineering, +60123456702
+TP003, Cheryl Lim, Psychology, Psychology, +60123456703
+TP004, David Wong, Marketing, Business, +60123456704
+TP005, Emily Chen, Biomedical Science, Health Sciences, +60123456705
+TP006, Faisal Ahmad, Civil Engineering, Engineering, +60123456706
+TP007, Grace Ong, Information Technology, Computing, +60123456707
+TP008, Henry Tan, Chemistry, Physical Sciences, +60123456708
+TP009, Isabella Neo, Finance, Business, +60123456709
+TP010, Jason Lau, Electrical Engineering, Engineering, +60123456710
+TP011, Karen Koh, Environmental Science, Environmental Studies, +60123456711
+TP012, Liam Tan, International Business, Business, +60123456712
+TP013, Maria Chua, Data Science, Computing, +60123456713
+TP014, Nathan Ng, Biotechnology, Health Sciences, +60123456714
+TP015, Olivia Goh, Mathematics, Physical Sciences, +60123456715
+TP016, Peter Lim, Computer Engineering, Computing, +60123456716
+TP017, Quinn Wong, Psychology, Psychology, +60123456717
+TP018, Rachel Tan, Human Resource, Business, +60123456718
+TP019, Samuel Chew, Physics, Physical Sciences, +60123456719
+TP020, Tiffany Cheng, Marine Biology, Environmental Studies, +60123456720
+TP021, Umar Ali, Chemical Engineering, Engineering, +60123456721
+TP022, Vivian Wong, Marketing, Business, +60123456722
+TP023, William Chua, Software Engineering, Computing, +60123456723
+TP024, Xander Lim, Genetics, Health Sciences, +60123456724
+TP025, Yvonne Tay, Earth Sciences, Environmental Studies, +60123456725
+TP026, Zachary Lee, Physics, Physical Sciences, +60123456726
+TP027, Amanda Tan, Accounting, Business, +60123456727
+TP028, Ben Ng, Robotics, Engineering, +60123456728
+TP029, Chloe Chan, Biochemistry, Health Sciences, +60123456729
+TP030, Dylan Wong, Artificial Intelligence, Computing, +60123456730

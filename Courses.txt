@@ -1,0 +1,17 @@
+Code, Name, Credits
+CS001, Computer Science, 120
+ME001, Mechanical Engineering, 120
+PY001, Psychology, 120
+BM001, Marketing, 120
+HS001, Biomedical Science, 120
+CE001, Civil Engineering, 120
+IT001, Information Technology, 120
+CH001, Chemistry, 120
+FN001, Finance, 120
+EE001, Electrical Engineering, 120
+ES001, Environmental Science, 120
+IB001, International Business, 120
+DS001, Data Science, 120
+BT001, Biotechnology, 120
+MA001, Mathematics, 120
+CE002, Computer Engineering, 120

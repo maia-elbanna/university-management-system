@@ -1,0 +1,11 @@
+ID, Name, Department, Contact No.
+L001, Sarah Lim, Computing, +60123456731
+L002, John Tan, Engineering, +60123456732
+L003, Emily Wong, Psychology, +60123456733
+L004, David Lee, Business, +60123456734
+L005, Rachel Ong, Health Sciences, +60123456735
+L006, Liam Chua, Environmental Studies, +60123456736
+L007, Karen Ng, Physical Sciences, +60123456737
+L008, Nathan Koh, Business, +60123456738
+L009, Vivian Chan, Computing, +60123456739
+L010, Zachary Tan, Engineering, +60123456740

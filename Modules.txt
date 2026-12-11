@@ -1,0 +1,16 @@
+Code, Name, Lecturer,Lecturer ID, Credits
+CS101, Introduction to Computer Science, Sarah Lim, L001, 3
+ME201, Mechanics of Materials, John Tan, L002, 4
+PY301, Introduction to Psychology, Emily Wong, L003,  3
+BM101, Principles of Marketing, David Lee, L004, 3
+HS102, Human Anatomy, Rachel Ong, L005, 4
+EN301, Environmental Science, Liam Chua, L006, 3
+PH201, General Physics, Karen Ng, L007, 4
+BM202, Financial Management, Nathan Koh, L008, 3
+CS202, Data Structures and Algorithms, Vivian Chan, L009, 4
+ME302, Thermodynamics, Zachary Tan, L010, 4
+CS303, Software Engineering, Sarah Lim, L001, 3
+ME204, Fluid Mechanics, John Tan, L002, 4
+PY401, Social Psychology, Emily Wong, L003, 3
+HS205, Microbiology, Rachel Ong, L004, 4
+EN102, Ecology and Conservation, Liam Chua, L005, 3

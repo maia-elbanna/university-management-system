@@ -1,0 +1,151 @@
+Code, Module Name, Lecturer, TP Number, Percentage, Grade
+CS101, Introduction to Computer Science, Sarah Lim, TP001, ,
+CS101, Introduction to Computer Science, Sarah Lim, TP002, ,
+CS101, Introduction to Computer Science, Sarah Lim, TP003, 90, A
+CS101, Introduction to Computer Science, Sarah Lim, TP004, 75, B
+CS101, Introduction to Computer Science, Sarah Lim, TP005, 82, A
+CS101, Introduction to Computer Science, Sarah Lim, TP006, 70, C
+CS101, Introduction to Computer Science, Sarah Lim, TP007, 88, A
+CS101, Introduction to Computer Science, Sarah Lim, TP008, 92, A
+CS101, Introduction to Computer Science, Sarah Lim, TP009, 80, B
+CS101, Introduction to Computer Science, Sarah Lim, TP010, 77, B
+ME201, Mechanics of Materials, John Tan, TP011, ,
+ME201, Mechanics of Materials, John Tan, TP012, , 
+ME201, Mechanics of Materials, John Tan, TP013, 82, A
+ME201, Mechanics of Materials, John Tan, TP014, 73, B
+ME201, Mechanics of Materials, John Tan, TP015, 79, B
+ME201, Mechanics of Materials, John Tan, TP016, 88, A
+ME201, Mechanics of Materials, John Tan, TP017, 67, C
+ME201, Mechanics of Materials, John Tan, TP018, 94, A
+ME201, Mechanics of Materials, John Tan, TP019, 80, B
+ME201, Mechanics of Materials, John Tan, TP020, 75, B
+PY301, Introduction to Psychology, Emily Wong, TP021, ,
+PY301, Introduction to Psychology, Emily Wong, TP022, ,
+PY301, Introduction to Psychology, Emily Wong, TP023, 82, A
+PY301, Introduction to Psychology, Emily Wong, TP024, 72, B
+PY301, Introduction to Psychology, Emily Wong, TP025, 84, A
+PY301, Introduction to Psychology, Emily Wong, TP026, 66, C
+PY301, Introduction to Psychology, Emily Wong, TP027, 88, A
+PY301, Introduction to Psychology, Emily Wong, TP028, 78, B
+PY301, Introduction to Psychology, Emily Wong, TP029, 69, C
+PY301, Introduction to Psychology, Emily Wong, TP030, 74, B
+BM101, Principles of Marketing, David Lee, TP001, ,
+BM101, Principles of Marketing, David Lee, TP002, ,
+BM101, Principles of Marketing, David Lee, TP003, 79, B
+BM101, Principles of Marketing, David Lee, TP004, 81, A
+BM101, Principles of Marketing, David Lee, TP005, 83, A
+BM101, Principles of Marketing, David Lee, TP006, 76, B
+BM101, Principles of Marketing, David Lee, TP007, 85, A
+BM101, Principles of Marketing, David Lee, TP008, 89, A
+BM101, Principles of Marketing, David Lee, TP009, 75, B
+BM101, Principles of Marketing, David Lee, TP010, 72, B
+HS102, Human Anatomy, Rachel Ong, TP011, ,
+HS102, Human Anatomy, Rachel Ong, TP012, ,
+HS102, Human Anatomy, Rachel Ong, TP013, 69, C
+HS102, Human Anatomy, Rachel Ong, TP014, 81, A
+HS102, Human Anatomy, Rachel Ong, TP015, 88, A
+HS102, Human Anatomy, Rachel Ong, TP016, 75, B
+HS102, Human Anatomy, Rachel Ong, TP017, 83, A
+HS102, Human Anatomy, Rachel Ong, TP018, 78, B
+HS102, Human Anatomy, Rachel Ong, TP019, 70, C
+HS102, Human Anatomy, Rachel Ong, TP020, 82, A
+EN301, Environmental Science, Liam Chua, TP021, ,
+EN301, Environmental Science, Liam Chua, TP022, ,
+EN301, Environmental Science, Liam Chua, TP023, 76, B
+EN301, Environmental Science, Liam Chua, TP024, 82, A
+EN301, Environmental Science, Liam Chua, TP025, 79, B
+EN301, Environmental Science, Liam Chua, TP026, 65, C
+EN301, Environmental Science, Liam Chua, TP027, 88, A
+EN301, Environmental Science, Liam Chua, TP028, 75, B
+EN301, Environmental Science, Liam Chua, TP029, 69, C
+EN301, Environmental Science, Liam Chua, TP030, 74, B
+PH201, General Physics, Karen Ng, TP001, ,
+PH201, General Physics, Karen Ng, TP002, ,
+PH201, General Physics, Karen Ng, TP003, 90, A
+PH201, General Physics, Karen Ng, TP004, 76, B
+PH201, General Physics, Karen Ng, TP005, 81, A
+PH201, General Physics, Karen Ng, TP006, 88, A
+PH201, General Physics, Karen Ng, TP007, 78, B
+PH201, General Physics, Karen Ng, TP008, 92, A
+PH201, General Physics, Karen Ng, TP009, 70, C
+PH201, General Physics, Karen Ng, TP010, 84, A
+BM202, Financial Management, Nathan Koh, TP011, ,
+BM202, Financial Management, Nathan Koh, TP012, ,
+BM202, Financial Management, Nathan Koh, TP013, 82, A
+BM202, Financial Management, Nathan Koh, TP014, 74, B
+BM202, Financial Management, Nathan Koh, TP015, 79, B
+BM202, Financial Management, Nathan Koh, TP016, 67, C
+BM202, Financial Management, Nathan Koh, TP017, 88, A
+BM202, Financial Management, Nathan Koh, TP018, 72, B
+BM202, Financial Management, Nathan Koh, TP019, 90, A
+BM202, Financial Management, Nathan Koh, TP020, 75, B
+CS202, Data Structures and Algorithms, Vivian Chan, TP001, ,
+CS202, Data Structures and Algorithms, Vivian Chan, TP002, ,
+CS202, Data Structures and Algorithms, Vivian Chan, TP003, 91, A
+CS202, Data Structures and Algorithms, Vivian Chan, TP004, 79, B
+CS202, Data Structures and Algorithms, Vivian Chan, TP005, 85, A
+CS202, Data Structures and Algorithms, Vivian Chan, TP006, 73, B
+CS202, Data Structures and Algorithms, Vivian Chan, TP007, 80, B
+CS202, Data Structures and Algorithms, Vivian Chan, TP008, 70, C
+CS202, Data Structures and Algorithms, Vivian Chan, TP009, 77, B
+CS202, Data Structures and Algorithms, Vivian Chan, TP010, 82, A
+ME302, Thermodynamics, Zachary Tan, TP011, ,
+ME302, Thermodynamics, Zachary Tan, TP012, ,
+ME302, Thermodynamics, Zachary Tan, TP013, 88, A
+ME302, Thermodynamics, Zachary Tan, TP014, 70, C
+ME302, Thermodynamics, Zachary Tan, TP015, 82, A
+ME302, Thermodynamics, Zachary Tan, TP016, 76, B
+ME302, Thermodynamics, Zachary Tan, TP017, 89, A
+ME302, Thermodynamics, Zachary Tan, TP018, 92, A
+ME302, Thermodynamics, Zachary Tan, TP019, 84, A
+ME302, Thermodynamics, Zachary Tan, TP020, 78, B
+CS303, Software Engineering, Sarah Lim, TP021, ,
+CS303, Software Engineering, Sarah Lim, TP022, ,
+CS303, Software Engineering, Sarah Lim, TP023, 78, B
+CS303, Software Engineering, Sarah Lim, TP024, 85, A
+CS303, Software Engineering, Sarah Lim, TP025, 80, B
+CS303, Software Engineering, Sarah Lim, TP026, 67, C
+CS303, Software Engineering, Sarah Lim, TP027, 88, A
+CS303, Software Engineering, Sarah Lim, TP028, 74, B
+CS303, Software Engineering, Sarah Lim, TP029, 84, A
+CS303, Software Engineering, Sarah Lim, TP030, 82, A
+ME204, Fluid Mechanics, John Tan, TP001, 86, A
+ME204, Fluid Mechanics, John Tan, TP002, 77, B
+ME204, Fluid Mechanics, John Tan, TP003, 75, B
+ME204, Fluid Mechanics, John Tan, TP004, 82, A
+ME204, Fluid Mechanics, John Tan, TP005, ,
+ME204, Fluid Mechanics, John Tan, TP006, ,
+ME204, Fluid Mechanics, John Tan, TP007, 78, B
+ME204, Fluid Mechanics, John Tan, TP008, 70, C
+ME204, Fluid Mechanics, John Tan, TP009, 83, A
+ME204, Fluid Mechanics, John Tan, TP010, 75, B
+PY401, Social Psychology, Emily Wong, TP011, 80, B
+PY401, Social Psychology, Emily Wong, TP012, 76, B
+PY401, Social Psychology, Emily Wong, TP013, 83, A
+PY401, Social Psychology, Emily Wong, TP014, 71, B
+PY401, Social Psychology, Emily Wong, TP015, 68, C
+PY401, Social Psychology, Emily Wong, TP016, ,
+PY401, Social Psychology, Emily Wong, TP017, ,
+PY401, Social Psychology, Emily Wong, TP018, 85, A
+PY401, Social Psychology, Emily Wong, TP019, 84, A
+PY401, Social Psychology, Emily Wong, TP020, 78, B
+HS205, Microbiology, Rachel Ong, TP021, 90, A
+HS205, Microbiology, Rachel Ong, TP022, 73, B
+HS205, Microbiology, Rachel Ong, TP023, 85, A
+HS205, Microbiology, Rachel Ong, TP024, 79, B
+HS205, Microbiology, Rachel Ong, TP025, 82, A
+HS205, Microbiology, Rachel Ong, TP026, 76, B
+HS205, Microbiology, Rachel Ong, TP027, 68, C
+HS205, Microbiology, Rachel Ong, TP028, 91, A
+HS205, Microbiology, Rachel Ong, TP029, ,
+HS205, Microbiology, Rachel Ong, TP030, ,
+EN102, Ecology and Conservation, Liam Chua, TP001, 78, B
+EN102, Ecology and Conservation, Liam Chua, TP002, 88, A
+EN102, Ecology and Conservation, Liam Chua, TP003, 80, B
+EN102, Ecology and Conservation, Liam Chua, TP004, 73, B
+EN102, Ecology and Conservation, Liam Chua, TP005, 91, A
+EN102, Ecology and Conservation, Liam Chua, TP006, ,
+EN102, Ecology and Conservation, Liam Chua, TP007, ,
+EN102, Ecology and Conservation, Liam Chua, TP008, 82, A
+EN102, Ecology and Conservation, Liam Chua, TP009, 88, A
+EN102, Ecology and Conservation, Liam Chua, TP010, 70, C
